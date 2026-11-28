@@ -1,3 +1,3 @@
-s1 = 'Where are the snows of yesteryear?'
-s2 = s1.split()
-print(s2[-2])
+the_list = ['where', 'are', 'the', 'snows?']
+s = '*'.join(the_list)
+print(s)
